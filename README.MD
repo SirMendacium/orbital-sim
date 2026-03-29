@@ -1,5 +1,6 @@
 # 🛰️ Simulador de Mecánica Orbital
 > ⚠️ **Work in progress** — proyecto en desarrollo activo. La estructura y la matemática están definidas; el código se está implementando.
+
 Simulación en tiempo real del movimiento de un satélite bajo la influencia gravitacional de un planeta. Implementado con integración numérica RK4, visualización animada en Pygame y gráficas de parámetros orbitales con Matplotlib.
 
 ---
